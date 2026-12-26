@@ -1,31 +1,31 @@
 {
- "at": "2026-12-26T13:04:15Z",
- "leagues_built": 24,
- "last_league_built": "2026-12-26T13:04:10Z",
+ "at": "2026-12-26T15:44:24Z",
+ "leagues_built": 1,
+ "last_league_built": "2026-12-26T15:44:20Z",
  "sources": [
   {
    "label": "Sleeper league: rosters, lineups, scores",
-   "at": "2026-12-26T13:04:00Z",
+   "at": "2026-12-26T15:44:11Z",
    "verb": "fetched"
   },
   {
    "label": "Sleeper projections (Rotowire)",
-   "at": "2026-12-26T12:50:46Z",
+   "at": "2026-12-26T15:30:47Z",
    "verb": "last changed"
   },
   {
    "label": "Sleeper player stats (games played)",
-   "at": "2026-12-24T01:08:37Z",
+   "at": "2026-12-17T00:08:32Z",
    "verb": "last changed"
   },
   {
    "label": "NFL game status (ESPN)",
-   "at": "2026-12-26T13:00:42Z",
+   "at": "2026-12-26T15:44:06Z",
    "verb": "fetched"
   },
   {
    "label": "Sleeper players file: names, NFL teams",
-   "at": "2026-12-26T13:00:41Z",
+   "at": "2026-12-26T15:43:57Z",
    "verb": "downloaded"
   },
   {
@@ -41,9 +41,9 @@
  ],
  "warnings": [],
  "storage": {
-  "site_bytes": 25839081,
+  "site_bytes": 26628489,
   "league_pages": 916,
-  "league_bytes": 23679593,
+  "league_bytes": 24469001,
   "assets_bytes": 592671,
   "limit_bytes": 1000000000
  }
