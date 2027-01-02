@@ -1,0 +1,50 @@
+{
+ "at": "2027-01-02T13:03:34Z",
+ "leagues_built": 22,
+ "last_league_built": "2027-01-02T13:03:29Z",
+ "sources": [
+  {
+   "label": "Sleeper league: rosters, lineups, scores",
+   "at": "2027-01-02T13:03:23Z",
+   "verb": "fetched"
+  },
+  {
+   "label": "Sleeper projections (Rotowire)",
+   "at": "2027-01-02T12:40:30Z",
+   "verb": "last changed"
+  },
+  {
+   "label": "Sleeper player stats (games played)",
+   "at": "2026-12-31T01:08:24Z",
+   "verb": "last changed"
+  },
+  {
+   "label": "NFL game status (ESPN)",
+   "at": "2027-01-02T13:00:39Z",
+   "verb": "fetched"
+  },
+  {
+   "label": "Sleeper players file: names, NFL teams",
+   "at": "2027-01-01T15:51:17Z",
+   "verb": "downloaded"
+  },
+  {
+   "label": "Injury status at kickoff (ff-history)",
+   "at": "2027-01-01T01:15:00Z",
+   "verb": "last saved"
+  },
+  {
+   "label": "Rookie list",
+   "at": "2026-12-30",
+   "verb": "updated"
+  }
+ ],
+ "warnings": [],
+ "storage": {
+  "site_bytes": 25292180,
+  "league_pages": 917,
+  "league_bytes": 23132491,
+  "assets_bytes": 592671,
+  "limit_bytes": 1000000000
+ }
+}
